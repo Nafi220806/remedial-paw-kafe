@@ -1,0 +1,17 @@
+# Environment variables dan informasi rahasia
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+**/node_modules/
+
+# Hasil build dan cache
+**/build/
+**/dist/
+**/.svelte-kit/
+**/coverage/
+
+# Log
+*.log
+npm-debug.log*
