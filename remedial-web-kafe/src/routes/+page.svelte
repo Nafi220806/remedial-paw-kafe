@@ -5,7 +5,7 @@
 <section class="hero">
   <h1>Sajian Harian & Manajemen Stok Kafe</h1>
   <p class="lead">
-    Jelajahi kurasi kopi, minuman non-kopi, dan camilan segar kami secara real-time,
+    Jelajahi minuman kopi, minuman non-kopi, dan camilan kami,
     atau kelola ketersediaan stok langsung melalui panel admin.
   </p>
   <div class="hero-actions">
